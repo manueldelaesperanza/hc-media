@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«La edad biológica <g>se puede rejuvenecer</g>»"
+  },
+  {
+   "title": "<g>A medias</g>",
+   "sub": "43 hombres sanos, 8 semanas de hábitos."
+  },
+  {
+   "title": "<g>−3,2 años</g> frente al control",
+   "sub": "En un reloj epigenético. Estudio piloto."
+  },
+  {
+   "title": "Primero, <g>mídela</g>",
+   "sub": "Luego cambia lo que depende de ti."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-20T18:00:00"
+}

@@ -65,3 +65,12 @@ El espacio de trabajo de Claude se reinicia sin aviso: TODO lo que haga falta de
 - 125 (mar 1, 18:00): propuesta A (Mayo Clin Proc, ya renderizada en carruseles/111/spec_A.json + caption_A.txt) o B (INE MNP 2025, 18 nov: esperanza de vida 84,05, +0,04). Reserva: Yale, Nature Medicine (51 estudios, edad epigenética; publicado en agosto). Sin el OK de Manuel no se programa.
 - Métricas IG 20–26 nov: 11 seguidores, 168 visualizaciones (200 antes). Mediana de alcance: reels 7 (antes 6), carruseles 4 (antes 6). Lo mejor: bici 16, nudillos 12. Meta Ads: sin campañas. Propuesta: prueba de anuncios con el mejor mito semanal; falta que Manuel diga el presupuesto.
 - Quincena 7–20 dic (136–163) planificada en el doc https://claude.ai/artifact/QgxBqDzqni2dgeY3YoAfD3. Prompts en planes/prompts-2026-12-07.md. Incluye TLW (7 reels del retiro + 2 carruseles) y 4 guiones de Manuel.
+
+## 30 nov · Línea editorial según las métricas y quincena 7–20 dic
+- Manuel (30 nov, 11:13): ya no hay que pedirle aprobación para las noticias ni los calendarios. Todo se decide por métricas, propias y de cuentas parecidas que funcionan.
+- Estudio: analisis/reels_2026.csv (54 reels, 30 sep–29 nov). Mediana de alcance de los reels: 18 en octubre, 7 en noviembre. Funcionan los mitos de comida y bebida cotidiana (vino 107, aceite 67, huevos 66), los mitos de gimnasio famosos (creatina 53) y los tests caseros. No funcionan los hábitos suaves (comer despacio, siesta, leer: 3–4).
+- Doc de la línea editorial: https://claude.ai/artifact/L63asoJEe2mrFsKfLH1CLX (datos, cuentas de referencia, reglas, cambios de la quincena, KPIs de los viernes, fuentes).
+- Reglas: por quincena 10–11 mitos de comida, 4–5 de gimnasio, 4 tests, 2 de temporada; primera frase con el gancho entre comillas; «Envíaselo a…» en todos los textos; 5 carruseles para guardar; secuelas de los mejores temas.
+- Reels de 8 s desde el 7 dic: 4 frases de 2 s, sin cierre, con @hope.longevity en la última (spec: "seg": 2.0, "outro": false). Del 1 al 6 dic siguen de 12 s: comparación A/B el 11 y el 18 dic.
+- Quincena 136–163: textos en planes/contenido_136_163.py (cifras comprobadas en las fuentes), prompts actualizados en planes/prompts-2026-12-07.md, música en musica/freepd/137.wav … 163.wav (8 s, lista en CREDITOS.txt).
+- Pendiente: imágenes en el ChatGPT de Manuel (el Mac se desconectó a los pocos minutos el 30 nov), render, Metricool con autoPublish (comprobar duplicados antes). Longevidad Hoy 139 y 153: los elijo yo los viernes 4 y 11.

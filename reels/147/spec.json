@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Los frutos secos <g>engordan</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "31 ensayos clínicos. Am J Clin Nutr."
+  },
+  {
+   "title": "<g>No subió</g> el peso",
+   "sub": "Ni la cintura, con un puñado al día."
+  },
+  {
+   "title": "Un puñado, <g>sin sal</g>",
+   "sub": "Y en lugar de otro picoteo."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-12T18:00:00"
+}

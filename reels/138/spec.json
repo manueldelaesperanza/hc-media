@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Test",
+   "title": "¿Subes <g>4 pisos</g> en menos de un minuto?"
+  },
+  {
+   "title": "60 escalones, <g>sin parar</g>",
+   "sub": "A paso rápido, sin correr."
+  },
+  {
+   "title": "Menos de 45 s: <g>corazón en forma</g>",
+   "sub": "Equivale a una buena prueba de esfuerzo."
+  },
+  {
+   "title": "Más de 1,5 min: <g>revísate</g>",
+   "sub": "El 58% tenía el corazón peor en la prueba."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-08T10:00:00"
+}

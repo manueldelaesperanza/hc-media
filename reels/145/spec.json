@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«El agua con gas <g>descalcifica</g> los huesos»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "2.538 adultos, estudio Framingham."
+  },
+  {
+   "title": "Con gas: <g>sin efecto</g>",
+   "sub": "La que sí se asoció con menos hueso: la cola."
+  },
+  {
+   "title": "Bebe la que <g>te guste</g>",
+   "sub": "Y la cola, mejor de vez en cuando."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-11T18:00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Si no llegas al fallo, <g>no creces</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "Metaanálisis en Sports Medicine."
+  },
+  {
+   "title": "Músculo <g>parecido</g> sin llegar",
+   "sub": "Quedarte a 1-3 repeticiones basta."
+  },
+  {
+   "title": "Menos fatiga, <g>más constancia</g>",
+   "sub": "Y menos riesgo de lesión."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-17T10:00:00"
+}

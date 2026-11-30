@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Las gambas <g>disparan el colesterol</g>»"
+  },
+  {
+   "title": "<g>A medias</g>",
+   "sub": "300 g diarios durante 3 semanas."
+  },
+  {
+   "title": "LDL <g>+7%</g>, HDL <g>+12%</g>",
+   "sub": "Y los triglicéridos, −13%."
+  },
+  {
+   "title": "En Navidad, <g>tranquilo</g>",
+   "sub": "Cuidado con las salsas, no con la gamba."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-16T18:00:00"
+}

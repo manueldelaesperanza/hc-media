@@ -1,0 +1,46 @@
+{
+ "type": "carousel",
+ "image": null,
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Guía de Navidad",
+   "title": "Lo más sano de <g>tu mesa de Navidad</g>",
+   "sub": "Cinco cosas que ya pones y que suman. Guárdala."
+  },
+  {
+   "kind": "text",
+   "kicker": "1 · Pescado",
+   "big": "−36%",
+   "title": "muertes coronarias",
+   "body": "Una o dos raciones de pescado azul a la semana se asociaron con un 36% menos de muertes por enfermedad coronaria.",
+   "source": "Mozaffarian y Rimm, JAMA, 2006"
+  },
+  {
+   "kind": "text",
+   "kicker": "2 · Aceite de oliva virgen extra",
+   "big": "−31%",
+   "title": "infartos, ictus y muertes cardiovasculares",
+   "body": "En el ensayo español PREDIMED, la dieta mediterránea con aceite de oliva virgen extra redujo un 31% los eventos cardiovasculares frente a una dieta baja en grasa.",
+   "source": "Estruch et al., NEJM, 2018"
+  },
+  {
+   "kind": "text",
+   "kicker": "3 · Frutos secos",
+   "big": "−28%",
+   "title": "eventos cardiovasculares",
+   "body": "En el mismo ensayo, la dieta mediterránea con 30 g de frutos secos al día los redujo un 28%. Pon un cuenco en lugar de otro aperitivo.",
+   "source": "Estruch et al., NEJM, 2018"
+  },
+  {
+   "kind": "text",
+   "kicker": "4 y 5 · Verdura y legumbre",
+   "title": "Lombarda, cardo, <g>lentejas</g>",
+   "body": "Comer 800 g de fruta y verdura al día se asoció con un 31% menos de mortalidad en 95 estudios (Aune et al., Int J Epidemiol, 2017). La lombarda, el cardo y unas lentejas el día 26 también cuentan."
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "publish": "2026-12-18T10:00:00"
+}

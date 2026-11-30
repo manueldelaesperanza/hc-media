@@ -1,0 +1,49 @@
+{
+ "type": "carousel",
+ "image": null,
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "The Longevity Check-Up",
+   "title": "Las 6 pruebas que dicen <g>cómo envejeces</g>",
+   "sub": "Lo que mide la ciencia de la longevidad, en una sola mañana en Madrid."
+  },
+  {
+   "kind": "text",
+   "kicker": "1 y 2",
+   "title": "Edad biológica y <g>composición corporal</g>",
+   "body": "Un reloj epigenético estima cuánto ha envejecido tu cuerpo por dentro a partir de tu ADN. Una DEXA mide tu músculo, tu grasa visceral y tus huesos con precisión de densitometría."
+  },
+  {
+   "kind": "text",
+   "kicker": "3 · VO₂ máx",
+   "big": "×5",
+   "title": "mortalidad con la peor forma física",
+   "body": "En 122.007 pruebas de esfuerzo, quienes tenían la peor forma cardiorrespiratoria tuvieron unas 5 veces más mortalidad que la élite. Más que el tabaco o la diabetes.",
+   "source": "Mandsager et al., JAMA Netw Open, 2018"
+  },
+  {
+   "kind": "text",
+   "kicker": "4 · Analítica de longevidad",
+   "title": "Más de <g>75 biomarcadores</g>",
+   "body": "Metabolismo, ApoB y Lp(a), inflamación, hormonas, tiroides, vitaminas: lo que una analítica de rutina no mira."
+  },
+  {
+   "kind": "text",
+   "kicker": "5 y 6",
+   "title": "HRV y <g>fuerza de agarre</g>",
+   "body": "La variabilidad cardíaca muestra cómo te recuperas y cómo duermes. Y cada 5 kg menos de fuerza de agarre se asoció con un 16% más de mortalidad en 139.691 personas.",
+   "source": "Leong et al., Lancet, 2015"
+  },
+  {
+   "kind": "text",
+   "kicker": "Y después",
+   "title": "Un informe médico y <g>tu plan de 12 meses</g>",
+   "body": "Lo revisas en persona con el equipo médico y te llevas un protocolo de entrenamiento, sueño y alimentación hecho con tus datos. Toda la información, en el enlace de la bio."
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "publish": "2026-12-12T10:00:00"
+}

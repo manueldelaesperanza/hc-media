@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Salir con el pelo mojado <g>te resfría</g>»"
+  },
+  {
+   "title": "<g>A medias</g>",
+   "sub": "El resfriado lo causa un virus, no el frío."
+  },
+  {
+   "title": "Pies en agua fría: <g>13 de 90</g>",
+   "sub": "Frente a 5 de 90 sin enfriarse."
+  },
+  {
+   "title": "El frío <g>despierta</g> al virus",
+   "sub": "Si ya lo llevas. Abrígate al salir."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-07T18:00:00"
+}

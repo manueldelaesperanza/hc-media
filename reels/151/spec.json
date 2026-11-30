@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Después de las cenas, <g>un detox</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "Revisión en J Hum Nutr Diet."
+  },
+  {
+   "title": "<g>Ningún ensayo</g> lo respalda",
+   "sub": "Ni elimina toxinas ni adelgaza a largo plazo."
+  },
+  {
+   "title": "Ya tienes <g>hígado y riñones</g>",
+   "sub": "Ayúdales: agua, sueño y comida real."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-14T18:00:00"
+}

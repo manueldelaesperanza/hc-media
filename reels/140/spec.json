@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«La vitamina C <g>evita los resfriados</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "29 ensayos, 11.306 personas. Cochrane."
+  },
+  {
+   "title": "Te resfrías <g>igual</g>",
+   "sub": "Solo te dura un 8% menos."
+  },
+  {
+   "title": "Mejor: <g>duerme y muévete</g>",
+   "sub": "Y una naranja, sí, pero por gusto."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-09T10:00:00"
+}

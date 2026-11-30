@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«La verdura congelada <g>es peor</g> que la fresca»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "UC Davis analizó 8 frutas y verduras."
+  },
+  {
+   "title": "Mismas vitaminas, <g>a veces más</g>",
+   "sub": "Se congela recién cogida."
+  },
+  {
+   "title": "La «fresca» de 5 días <g>pierde</g>",
+   "sub": "Usa el congelador sin culpa."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-09T18:00:00"
+}

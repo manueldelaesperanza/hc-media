@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Test",
+   "title": "Levántate de una silla <g>5 veces</g> sin manos"
+  },
+  {
+   "title": "Brazos cruzados, <g>cronométrate</g>",
+   "sub": "De sentado a de pie, 5 veces seguidas."
+  },
+  {
+   "title": "Los más lentos: <g>casi el doble</g>",
+   "sub": "De mortalidad. 28.036 personas, BMJ."
+  },
+  {
+   "title": "Se entrena: <g>sentadillas</g>",
+   "sub": "La fuerza de piernas se gana a cualquier edad."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-11T10:00:00"
+}

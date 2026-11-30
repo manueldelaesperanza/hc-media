@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Freír con aceite de oliva <g>es malo</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "10 aceites calentados hasta 240 °C."
+  },
+  {
+   "title": "El virgen extra, <g>el más estable</g>",
+   "sub": "Menos compuestos dañinos que los demás."
+  },
+  {
+   "title": "Fríe con <g>AOVE</g>",
+   "sub": "Y no lo reutilices muchas veces."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-17T18:00:00"
+}

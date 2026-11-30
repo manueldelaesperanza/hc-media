@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«El azúcar pone <g>hiperactivos</g> a los niños»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "16 ensayos a doble ciego. JAMA."
+  },
+  {
+   "title": "<g>Sin efecto</g> en la conducta",
+   "sub": "Ni siquiera en niños con TDAH."
+  },
+  {
+   "title": "Lo que cambia es <g>la fiesta</g>",
+   "sub": "Y lo que esperan ver los padres."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-20T10:00:00"
+}

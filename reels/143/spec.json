@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Para el corazón <g>solo vale el cardio</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "12.591 adultos seguidos unos 10 años."
+  },
+  {
+   "title": "Menos de 1 h de pesas: <g>−40–70%</g>",
+   "sub": "De infartos e ictus."
+  },
+  {
+   "title": "Suma <g>2 días de fuerza</g>",
+   "sub": "Sin dejar de caminar."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-10T18:00:00"
+}

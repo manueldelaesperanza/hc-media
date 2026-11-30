@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«El jamón ibérico es <g>grasa buena</g>»"
+  },
+  {
+   "title": "<g>A medias</g>",
+   "sub": "Su grasa se parece a la del aceite de oliva."
+  },
+  {
+   "title": "Pero es <g>carne procesada</g>",
+   "sub": "Cada 50 g al día, +18% de cáncer de colon."
+  },
+  {
+   "title": "En Navidad, <g>con medida</g>",
+   "sub": "Un plato para compartir, no a diario."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-15T10:00:00"
+}

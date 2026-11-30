@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Dato de Navidad",
+   "title": "Nochebuena, el día <g>con más infartos</g>"
+  },
+  {
+   "title": "<g>+37%</g> de infartos",
+   "sub": "283.014 infartos en Suecia, 16 años. BMJ."
+  },
+  {
+   "title": "El pico: <g>hacia las 22:00</g>",
+   "sub": "Comida, alcohol, estrés y emociones."
+  },
+  {
+   "title": "Ante un dolor en el pecho, <g>112</g>",
+   "sub": "Aunque estés en plena cena."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-19T18:00:00"
+}

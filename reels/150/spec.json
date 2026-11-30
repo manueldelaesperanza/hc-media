@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Test",
+   "title": "Tu pulso, <g>1 minuto después</g> de un esfuerzo"
+  },
+  {
+   "title": "Sube escaleras y <g>mide el pulso</g>",
+   "sub": "Para, espera 1 minuto y vuelve a medir."
+  },
+  {
+   "title": "Baja 12 o menos: <g>el doble de riesgo</g>",
+   "sub": "2.428 adultos, NEJM."
+  },
+  {
+   "title": "Más de 12: <g>buena señal</g>",
+   "sub": "Y mejora con ejercicio aeróbico."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-14T10:00:00"
+}

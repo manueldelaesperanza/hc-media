@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Si levantas pesas <g>te pondrás enorme</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "Metaanálisis de hombres y mujeres que entrenan."
+  },
+  {
+   "title": "Ganan <g>fuerza</g>, no volumen",
+   "sub": "En proporción, igual que ellos."
+  },
+  {
+   "title": "A partir de los 40, <g>pesas</g>",
+   "sub": "Músculo y hueso que no quieres perder."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-13T10:00:00"
+}

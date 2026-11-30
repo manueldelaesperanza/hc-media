@@ -1,0 +1,46 @@
+{
+ "type": "carousel",
+ "image": null,
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Guía de invierno",
+   "title": "4 cosas que te hacen <g>resfriarte menos</g>",
+   "sub": "Con estudios, no con remedios de la abuela. Guárdala."
+  },
+  {
+   "kind": "text",
+   "kicker": "1 · Duerme 7 horas",
+   "big": "×4,2",
+   "title": "más resfriados durmiendo menos de 6 h",
+   "body": "A 164 adultos sanos se les puso el virus del resfriado en la nariz. Quienes dormían menos de 6 horas tuvieron 4,2 veces más probabilidad de resfriarse que quienes dormían más de 7.",
+   "source": "Prather et al., Sleep, 2015"
+  },
+  {
+   "kind": "text",
+   "kicker": "2 · Muévete casi a diario",
+   "big": "−43%",
+   "title": "días con resfriado",
+   "body": "En 1.002 adultos seguidos 12 semanas de otoño e invierno, quienes hacían ejercicio aeróbico 5 días o más por semana pasaron un 43% menos de días resfriados que los sedentarios.",
+   "source": "Nieman et al., Br J Sports Med, 2011"
+  },
+  {
+   "kind": "text",
+   "kicker": "3 · Lávate las manos",
+   "big": "−21%",
+   "title": "infecciones respiratorias",
+   "body": "Una revisión de 30 estudios en hogares, colegios y trabajos: los programas de lavado de manos redujeron un 21% las infecciones respiratorias.",
+   "source": "Aiello et al., Am J Public Health, 2008"
+  },
+  {
+   "kind": "text",
+   "kicker": "4 · Vacúnate de la gripe",
+   "title": "Si tienes 60 o más, <g>te toca</g>",
+   "body": "La gripe no es un resfriado fuerte: tumba a cualquiera y sobrecarga el corazón. En España la vacuna se recomienda a partir de los 60 años y en grupos de riesgo."
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "publish": "2026-12-07T10:00:00"
+}

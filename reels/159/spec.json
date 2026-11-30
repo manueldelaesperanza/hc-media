@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Las agujetas son <g>ácido láctico</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "Med Sci Sports Exerc, 1983."
+  },
+  {
+   "title": "Cuesta abajo: <g>agujetas</g>",
+   "sub": "Sin subir el lactato."
+  },
+  {
+   "title": "Son <g>microrroturas</g>",
+   "sub": "Y se reparan solas en 2-3 días."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-18T18:00:00"
+}

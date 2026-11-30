@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Los lácteos enteros <g>engordan</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "Revisión de 16 estudios. Eur J Nutr."
+  },
+  {
+   "title": "11 de 16: <g>menos obesidad</g>",
+   "sub": "Con más lácteo entero."
+  },
+  {
+   "title": "Entera o desnatada, <g>la que te guste</g>",
+   "sub": "Sin azúcar añadido, eso sí."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-13T18:00:00"
+}

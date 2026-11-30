@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Test",
+   "title": "¿Cuánto tardas en caminar <g>400 metros</g>?"
+  },
+  {
+   "title": "A buen paso, <g>sin correr</g>",
+   "sub": "Una vuelta a una pista de atletismo."
+  },
+  {
+   "title": "Los más lentos: <g>×3–4</g>",
+   "sub": "Más mortalidad en 6 años. 70 a 79 años."
+  },
+  {
+   "title": "Hazlo con <g>tus padres</g>",
+   "sub": "Y salid a caminar juntos."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-19T10:00:00"
+}

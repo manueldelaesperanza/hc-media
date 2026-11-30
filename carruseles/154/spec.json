@@ -1,0 +1,55 @@
+{
+ "type": "carousel",
+ "image": null,
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Guía de regalos",
+   "title": "6 regalos que <g>suman años de vida</g>",
+   "sub": "Con estudios detrás. Guárdala para estas Navidades."
+  },
+  {
+   "kind": "text",
+   "kicker": "1 · Unas mancuernas",
+   "big": "−40–70%",
+   "bigsize": 180,
+   "title": "infartos e ictus",
+   "body": "Menos de 1 hora de fuerza por semana ya se asoció con entre un 40% y un 70% menos de infartos e ictus en 12.591 adultos.",
+   "source": "Liu et al., Med Sci Sports Exerc, 2019"
+  },
+  {
+   "kind": "text",
+   "kicker": "2 · Una bici para ir a trabajar",
+   "big": "−41%",
+   "title": "mortalidad",
+   "body": "En 264.337 británicos, ir en bici al trabajo se asoció con un 41% menos de mortalidad y un 46% menos de enfermedad cardiovascular.",
+   "source": "Celis-Morales et al., BMJ, 2017"
+  },
+  {
+   "kind": "text",
+   "kicker": "3 · Clases de baile",
+   "big": "−76%",
+   "title": "riesgo de demencia",
+   "body": "En 469 mayores de 75 años seguidos 5 años, bailar con frecuencia fue la actividad física asociada con menos demencia.",
+   "source": "Verghese et al., NEJM, 2003"
+  },
+  {
+   "kind": "text",
+   "kicker": "4 · Un buen libro",
+   "big": "23",
+   "title": "meses más de vida",
+   "body": "En 3.635 adultos de más de 50 años seguidos 12 años, quienes leían libros vivieron de media 23 meses más que quienes no.",
+   "source": "Bavishi et al., Soc Sci Med, 2016"
+  },
+  {
+   "kind": "text",
+   "kicker": "5 y 6",
+   "title": "Naturaleza y <g>una revisión</g>",
+   "body": "Una escapada al campo: 2 horas a la semana en la naturaleza se asociaron con mejor salud en 19.806 personas (White et al., Sci Rep, 2019). Y una revisión de longevidad para saber desde dónde empiezas."
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "publish": "2026-12-16T10:00:00"
+}
