@@ -111,10 +111,10 @@ def end_card_html(w, h, title, sub, pill):
 <div class='pill' style='margin-top:46px;font-size:34px;padding:22px 46px'>{pill}</div></div></div>"""
 
 
-def reel_beat_html(image, b, handle=False):
+def reel_beat_html(image, b, handle=False, pos='50% 50%'):
     tag = f"<div class='sub' style='position:absolute;left:0;right:0;bottom:150px;text-align:center;font-size:34px;color:{GOLD};letter-spacing:.08em'>{HANDLE}</div>" if handle else ""
     return f"""<div class='page' style='width:1080px;height:1920px'>{tag}
-<img class='photo' src='{img_uri(image)}' style='height:1180px'>
+<img class='photo' src='{img_uri(image)}' style='height:1180px;object-position:{pos}'>
 <div class='fade' style='top:640px;height:560px;background:linear-gradient(to bottom,rgba(18,22,18,0),{BG} 92%)'></div>
 {SHADE}{brand()}
 <div class='block' style='top:1100px'>
@@ -190,7 +190,7 @@ def render_reel(spec, out, seg=2.4, xf=0.25):
     seg = spec.get("seg", seg)
     outro = spec.get("outro", True)
     nb = len(spec["beats"])
-    htmls = [reel_beat_html(spec["image"], b, handle=(not outro and i == nb - 1)) for i, b in enumerate(spec["beats"])]
+    htmls = [reel_beat_html(spec["image"], b, handle=(not outro and i == nb - 1), pos=spec.get("imgpos", "50% 50%")) for i, b in enumerate(spec["beats"])]
     if outro:
         htmls.append(end_card_html(1080, 1920, "SÍGUENOS PARA <g>VIVIR MÁS</g>", "Ciencia de la longevidad, sin humo.", f"SÍGUENOS · {HANDLE}"))
     pngs = [tmp / f"b{i}.png" for i in range(len(htmls))]

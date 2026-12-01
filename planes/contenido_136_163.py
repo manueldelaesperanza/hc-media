@@ -13,8 +13,8 @@ P = {}
 MOC = "¿Mito o ciencia?"
 
 
-def R(n, date, beats, caption):
-    P[n] = dict(type="reel", date=date, beats=beats, caption=caption)
+def R(n, date, beats, caption, imgpos=None):
+    P[n] = dict(type="reel", date=date, beats=beats, caption=caption, imgpos=imgpos)
 
 
 def C(n, date, slides, caption):
@@ -455,6 +455,11 @@ Para cambiarla, primero hay que medirla. Envíaselo a quien ya está pensando en
 #longevidad #edadbiologica #epigenetica #propositos""")
 
 
+# Fotos con el motivo abajo: encuadre más bajo para que no lo tape el degradado.
+for _k in ("152", "155", "157", "162"):
+    P[_k]["imgpos"] = "50% 92%"
+
+
 def main():
     for n, d in P.items():
         base = ROOT / ("carruseles" if d["type"] == "carousel" else "reels") / n
@@ -467,6 +472,7 @@ def main():
             spec["beats"] = d["beats"]
             spec["seg"] = 2.0
             spec["outro"] = False
+            if d.get("imgpos"): spec["imgpos"] = d["imgpos"]
             if (base / "imagen.jpg").exists(): spec["image"] = "imagen.jpg"
         spec["publish"] = d["date"]
         (base / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
