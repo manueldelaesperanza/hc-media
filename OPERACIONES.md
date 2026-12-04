@@ -78,3 +78,8 @@ El espacio de trabajo de Claude se reinicia sin aviso: TODO lo que haga falta de
 - 1 dic 17:30–17:45: Manuel conectó el Mac. Las 26 imágenes de 136–163 hechas en ChatGPT (la cola siguió sola durante la mañana; 140, 159 y 160 se rehicieron). Bajada por trozos: el puente corta las respuestas a ~262.000 caracteres, así que window.__c(k,i) devuelve 'PARTk.i/n:…:END' de 245.000 y se rellena hasta 120.000 para que no entre en el contexto; tools/extract_imgs.py junta los trozos.
 - Render: 5 carruseles (hl136…hl158) y 21 reels de 8 s con música (reel_pd.mp4). Nuevo "imgpos" en la spec del reel para fotos con el motivo abajo (152, 155, 157, 162: "50% 92%").
 - Metricool: 26 publicaciones del 7 al 20 dic, IG+FB, autoPublish, sin duplicados (ids 449708543–449712735). Pendiente: Longevidad Hoy 139 (8 dic) y 153 (15 dic), los viernes 4 y 11.
+
+## 4 dic · Viernes: Longevidad Hoy y métricas
+- Longevidad Hoy 139 (mar 8 dic 18:00, IG+FB, autoPublish, id 453724445): ultraprocesados y músculo (Akkaya et al., UCSF, RSNA 2 dic 2026; 3.214 adultos del Osteoarthritis Initiative, 61 años; preliminar, observacional). Elegida sin consultar, según la línea editorial (comida cotidiana + fuerza).
+- Métricas 27 nov–3 dic: alcance de los reels 1–16 (mediana ~5; el mejor, tenis con 16; proteína 7, baño 10). Tiempo medio 0,7–3,8 s. Envíos y guardados: 0. Carruseles: 4–5 de alcance (rutina en casa 15 visualizaciones). Sin campañas de Meta Ads.
+- Siguiente prueba: reels de 8 s desde el 7 dic; comparación el 11 y el 18 dic. Si no mejora, probar Trial Reels (se muestran solo a no seguidores) en la quincena del 21 dic.
