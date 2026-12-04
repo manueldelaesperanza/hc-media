@@ -1,0 +1,54 @@
+{
+ "type": "carousel",
+ "image": null,
+ "slides": [
+  {
+   "kind": "news",
+   "label": "LONGEVIDAD HOY · 8 DIC",
+   "title": "Los ultraprocesados también <g>te quitan músculo</g>",
+   "size": 84,
+   "sub": "Presentado esta semana en el congreso de la Sociedad Radiológica de Norteamérica (RSNA), en Chicago."
+  },
+  {
+   "kind": "text",
+   "kicker": "El estudio",
+   "big": "3.214",
+   "bigsize": 190,
+   "title": "adultos con resonancia del muslo",
+   "body": "Edad media, 61 años. Midieron con resonancia el volumen y la calidad del cuádriceps y los isquiotibiales, y la fuerza de la rodilla.",
+   "source": "Akkaya et al., Universidad de California San Francisco, RSNA 2026"
+  },
+  {
+   "kind": "text",
+   "kicker": "Lo que vieron",
+   "title": "Más ultraprocesados, <g>menos músculo</g>",
+   "size": 66,
+   "body": "Cuanto mayor era la parte de ultraprocesados en la dieta, más pequeños, de peor calidad y más débiles eran los músculos del muslo. En hombres y en mujeres."
+  },
+  {
+   "kind": "text",
+   "kicker": "Y no era por comer más",
+   "title": "Ni por las calorías <g>ni por el peso</g>",
+   "size": 66,
+   "body": "La relación se mantuvo teniendo en cuenta las calorías, el peso, la edad y la actividad física de cada persona."
+  },
+  {
+   "kind": "text",
+   "kicker": "Con perspectiva",
+   "title": "Es un congreso, <g>no un artículo</g>",
+   "size": 66,
+   "body": "Son resultados preliminares, aún sin publicar en una revista, de un estudio observacional: muestran una asociación, no una causa. Pero encajan con lo que ya sabemos."
+  },
+  {
+   "kind": "text",
+   "kicker": "Qué hacer",
+   "title": "Comida real y <g>2 días de fuerza</g>",
+   "size": 66,
+   "body": "Cambia el snack envasado por fruta, yogur natural o frutos secos. Y entrena piernas: sentadillas, escaleras, levantarte de la silla sin manos. El músculo es tu seguro de vida."
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "publish": "2026-12-08T18:00:00"
+}
