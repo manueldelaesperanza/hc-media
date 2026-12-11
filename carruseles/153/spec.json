@@ -1,0 +1,56 @@
+{
+ "type": "carousel",
+ "image": null,
+ "slides": [
+  {
+   "kind": "news",
+   "label": "LONGEVIDAD HOY · 15 DIC",
+   "title": "Lo que comen tus hijos hoy <g>cuenta para su intestino mañana</g>",
+   "size": 80,
+   "sub": "Un estudio con 111.999 niños escandinavos, publicado esta semana en la revista Gut."
+  },
+  {
+   "kind": "text",
+   "kicker": "El estudio",
+   "big": "111.999",
+   "bigsize": 180,
+   "title": "niños seguidos hasta 17 años",
+   "body": "Tres cohortes de Noruega, Dinamarca y Suecia. Sus familias contaron qué comían entre los 7 y los 15 años, y después se vio quién desarrollaba enfermedad de Crohn o colitis ulcerosa.",
+   "source": "Guo et al., Gut, diciembre 2026"
+  },
+  {
+   "kind": "text",
+   "kicker": "Lo que suma riesgo",
+   "big": "+32%",
+   "bigsize": 190,
+   "title": "con snacks salados en la adolescencia",
+   "body": "Patatas fritas de bolsa, nachos y palomitas se asociaron con un 32% más de enfermedad inflamatoria intestinal y un 51% más de colitis ulcerosa."
+  },
+  {
+   "kind": "text",
+   "kicker": "Lo que se asoció a menos riesgo",
+   "big": "−64%",
+   "bigsize": 190,
+   "title": "de Crohn con más fruta de adolescente",
+   "body": "Y comer más pescado en la infancia se asoció con un 35% menos de enfermedad de Crohn."
+  },
+  {
+   "kind": "text",
+   "kicker": "Con perspectiva",
+   "title": "Es un estudio <g>observacional</g>",
+   "size": 66,
+   "body": "Muestra asociaciones, no causas, y no tuvo en cuenta toda la dieta ni el ejercicio. Algún dato no encaja del todo: la fruta en la infancia se asoció con menos Crohn, pero con más colitis."
+  },
+  {
+   "kind": "text",
+   "kicker": "Qué hacer",
+   "title": "Fruta a mano y <g>pescado 2 veces por semana</g>",
+   "size": 66,
+   "body": "Deja las bolsas de snacks para ocasiones y ten fruta lavada y a la vista en casa. Lo que comen de pequeños les acompaña toda la vida."
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "publish": "2026-12-15T18:00:00"
+}
