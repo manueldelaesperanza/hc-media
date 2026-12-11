@@ -90,3 +90,5 @@ El espacio de trabajo de Claude se reinicia sin aviso: TODO lo que haga falta de
 - Carruseles: 4–5 de alcance, sin cambios. Envíos y guardados siguen en 0. Sin Meta Ads.
 - Longevidad Hoy 153 (mar 15 dic 18:00, id 463551860): snacks salados en la adolescencia y enfermedad inflamatoria intestinal (Guo et al., Gut, dic 2026; 111.999 niños escandinavos).
 - Quincena 164–191: planes/contenido_164_191.py (21 reels de 8 s, 5 carruseles; serie abuela, secuelas de vino y huevos, 4 tests, propósitos), prompts en planes/prompts-2026-12-21.md, música musica/freepd/165…191.wav. Longevidad Hoy 167 (22 dic) y 181 (29 dic) se eligen los viernes 18 y el 23 dic.
+- Imágenes 164–191 hechas en ChatGPT (cola runner2.js, 26/26 sin fallos, ~08:14–08:40 UTC). Render: 5 carruseles (hl164, hl172, hl178, hl186, hl190) y 21 reels de 8 s con música. imgpos: 166 "50% 80%"; 182, 184, 187, 191 "50% 92%". Música 180 cambiada a New Hero in Town (Cha-Cha Ender dura 4,9 s y cortaba el reel).
+- Metricool: 26 publicaciones del 21 dic al 3 ene, IG+FB, autoPublish, sin duplicados previos (ids 463592424–463594728).
