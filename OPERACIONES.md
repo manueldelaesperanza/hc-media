@@ -83,3 +83,10 @@ El espacio de trabajo de Claude se reinicia sin aviso: TODO lo que haga falta de
 - Longevidad Hoy 139 (mar 8 dic 18:00, IG+FB, autoPublish, id 453724445): ultraprocesados y músculo (Akkaya et al., UCSF, RSNA 2 dic 2026; 3.214 adultos del Osteoarthritis Initiative, 61 años; preliminar, observacional). Elegida sin consultar, según la línea editorial (comida cotidiana + fuerza).
 - Métricas 27 nov–3 dic: alcance de los reels 1–16 (mediana ~5; el mejor, tenis con 16; proteína 7, baño 10). Tiempo medio 0,7–3,8 s. Envíos y guardados: 0. Carruseles: 4–5 de alcance (rutina en casa 15 visualizaciones). Sin campañas de Meta Ads.
 - Siguiente prueba: reels de 8 s desde el 7 dic; comparación el 11 y el 18 dic. Si no mejora, probar Trial Reels (se muestran solo a no seguidores) en la quincena del 21 dic.
+
+## 11 dic · Viernes: métricas, Longevidad Hoy 153 y quincena 21 dic–3 ene
+- Prueba de duración: reels de 12 s (30 nov–6 dic) mediana de alcance 4; reels de 8 s (7–10 dic) mediana 12. Se quedan los 8 s.
+- Pico: «Abuelos que cuidan nietos» (5 dic) 118 de alcance y «Pelo mojado» 28. Lo familiar y lo que «dice la abuela» funciona → serie «Lo que dice tu abuela» en la quincena de Navidad.
+- Carruseles: 4–5 de alcance, sin cambios. Envíos y guardados siguen en 0. Sin Meta Ads.
+- Longevidad Hoy 153 (mar 15 dic 18:00, id 463551860): snacks salados en la adolescencia y enfermedad inflamatoria intestinal (Guo et al., Gut, dic 2026; 111.999 niños escandinavos).
+- Quincena 164–191: planes/contenido_164_191.py (21 reels de 8 s, 5 carruseles; serie abuela, secuelas de vino y huevos, 4 tests, propósitos), prompts en planes/prompts-2026-12-21.md, música musica/freepd/165…191.wav. Longevidad Hoy 167 (22 dic) y 181 (29 dic) se eligen los viernes 18 y el 23 dic.
