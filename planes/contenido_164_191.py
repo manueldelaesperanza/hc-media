@@ -458,6 +458,13 @@ Envíaselo a quien te las ponía en el plato.
 #longevidad #abuela #zanahoria #mitoociencia""")
 
 
+# Fotos con el motivo abajo: encuadre más bajo para que no lo tape el degradado.
+for _k in ("166",):
+    P[_k]["imgpos"] = "50% 80%"
+for _k in ("182", "184", "187", "191"):
+    P[_k]["imgpos"] = "50% 92%"
+
+
 def main():
     for n, d in P.items():
         base = ROOT / ("carruseles" if d["type"] == "carousel" else "reels") / n
