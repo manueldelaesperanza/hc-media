@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Lo que dice tu abuela",
+   "title": "«Come espinacas, <g>que tienen mucho hierro</g>»"
+  },
+  {
+   "title": "<g>A medias</g>",
+   "sub": "Tienen hierro, pero se absorbe poco."
+  },
+  {
+   "title": "Los <g>oxalatos</g> lo atrapan",
+   "sub": "Como a casi todo el hierro vegetal."
+  },
+  {
+   "title": "Truco: <g>con vitamina C</g>",
+   "sub": "Un chorro de limón o pimiento crudo."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-29T10:00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Test",
+   "title": "¿Caminas <g>rápido o despacio</g>?"
+  },
+  {
+   "title": "Paso ligero: <g>−24%</g> de mortalidad",
+   "sub": "Frente a caminar despacio."
+  },
+  {
+   "title": "50.225 caminantes, <g>Reino Unido</g>",
+   "sub": "British Journal of Sports Medicine."
+  },
+  {
+   "title": "La pista: <g>hablar sin cantar</g>",
+   "sub": "Si puedes cantar, acelera."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-02T18:00:00"
+}

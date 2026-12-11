@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Una copita, <g>que quita el frío</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "El alcohol abre los vasos de la piel."
+  },
+  {
+   "title": "Notas calor, <g>pierdes calor</g>",
+   "sub": "Y baja la temperatura del cuerpo."
+  },
+  {
+   "title": "Para el frío, <g>abrigo y caldo</g>",
+   "sub": "La copa, dentro y sentado."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-21T18:00:00"
+}

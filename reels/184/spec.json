@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Propósitos 2027",
+   "title": "Escribe tu propósito <g>en positivo</g>"
+  },
+  {
+   "title": "«Dejar de…»: <g>47%</g> lo logró",
+   "sub": "1.066 personas seguidas todo 2018."
+  },
+  {
+   "title": "«Empezar a…»: <g>59%</g>",
+   "sub": "Lo mismo, dicho en positivo."
+  },
+  {
+   "title": "No «dejar el azúcar»: <g>«fruta de postre»</g>",
+   "sub": "Cambia una palabra."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-31T10:00:00"
+}

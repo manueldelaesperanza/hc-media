@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Lo que dice tu abuela",
+   "title": "«Deja de crujirte los dedos, <g>que te dará artrosis</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "215 personas, sin diferencias."
+  },
+  {
+   "title": "Un médico lo probó <g>60 años</g>",
+   "sub": "Solo con una mano. Ninguna con artrosis."
+  },
+  {
+   "title": "El chasquido es <g>gas</g>",
+   "sub": "Una burbuja en la articulación."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-23T18:00:00"
+}

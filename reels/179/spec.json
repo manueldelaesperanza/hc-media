@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Para quitar tripa, <g>abdominales</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "Ensayo de 6 semanas, J Strength Cond Res."
+  },
+  {
+   "title": "La grasa de la tripa <g>no bajó</g>",
+   "sub": "Con 7 ejercicios de abdomen, 5 días a la semana."
+  },
+  {
+   "title": "Lo que funciona: <g>todo el cuerpo y la dieta</g>",
+   "sub": "La grasa no se quema por zonas."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-28T18:00:00"
+}

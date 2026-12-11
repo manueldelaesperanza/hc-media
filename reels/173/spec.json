@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Cerveza antes que vino, <g>¿mejor resaca?</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "90 voluntarios, ensayo en el Am J Clin Nutr."
+  },
+  {
+   "title": "El orden <g>no cambió</g> la resaca",
+   "sub": "Lo que cuenta es cuánto bebes."
+  },
+  {
+   "title": "Mezclar no es el problema: <g>la cantidad sí</g>",
+   "sub": "Y vomitar fue la mejor pista."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-25T18:00:00"
+}

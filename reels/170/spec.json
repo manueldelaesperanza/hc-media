@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Lo que dice tu abuela",
+   "title": "«Tómate un caldo, <g>que cura el resfriado</g>»"
+  },
+  {
+   "title": "<g>A medias</g>",
+   "sub": "No lo cura, pero algo ayuda."
+  },
+  {
+   "title": "<g>Descongestiona</g> más que el agua",
+   "sub": "Y en el laboratorio frenó la inflamación."
+  },
+  {
+   "title": "Caldo, sí. <g>Milagros, no</g>",
+   "sub": "Hidrata, calienta y sienta bien."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-24T10:00:00"
+}

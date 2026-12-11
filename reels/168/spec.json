@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Lo que dice tu abuela",
+   "title": "«Espera 2 horas <g>para bañarte</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "La Cruz Roja revisó las pruebas."
+  },
+  {
+   "title": "<g>Ningún caso</g> documentado",
+   "sub": "De ahogamiento por nadar tras comer."
+  },
+  {
+   "title": "Lo que sí pesa: <g>el alcohol</g>",
+   "sub": "Y nadar solo o sin vigilancia."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-23T10:00:00"
+}

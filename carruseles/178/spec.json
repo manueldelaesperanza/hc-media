@@ -1,0 +1,48 @@
+{
+ "type": "carousel",
+ "image": null,
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Propósitos 2027",
+   "title": "5 hábitos que suman <g>más de 12 años de vida</g>",
+   "sub": "Los de la ciencia, no los del gimnasio de enero. Guárdalo."
+  },
+  {
+   "kind": "text",
+   "kicker": "El estudio",
+   "big": "+14",
+   "title": "años para ellas, +12,2 para ellos",
+   "body": "En 123.219 adultos seguidos hasta 34 años, quienes a los 50 cumplían los 5 hábitos vivían de media 14 años más (mujeres) y 12,2 años más (hombres).",
+   "source": "Li et al., Circulation, 2018"
+  },
+  {
+   "kind": "text",
+   "kicker": "Hábito 1 y 2",
+   "title": "No fumar y <g>moverte 30 minutos al día</g>",
+   "body": "Dejar el tabaco es lo que más suma. Y media hora diaria de ejercicio moderado o intenso: caminar rápido cuenta."
+  },
+  {
+   "kind": "text",
+   "kicker": "Hábito 3",
+   "title": "Comer <g>bien</g>",
+   "body": "Verdura, fruta, legumbres, frutos secos, cereales integrales y aceite de oliva. Menos carne roja, procesados y azúcar."
+  },
+  {
+   "kind": "text",
+   "kicker": "Hábito 4 y 5",
+   "title": "Peso saludable y <g>alcohol, poco o nada</g>",
+   "body": "En el estudio, el peso saludable era un índice de masa corporal de 18,5 a 24,9. Y hoy sabemos que con el alcohol, cuanto menos, mejor."
+  },
+  {
+   "kind": "text",
+   "kicker": "El truco",
+   "title": "Elige <g>uno</g> y empieza el lunes",
+   "body": "No los cinco a la vez. Uno bien hecho durante dos meses vale más que cinco que dejas en febrero."
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "publish": "2026-12-28T10:00:00"
+}

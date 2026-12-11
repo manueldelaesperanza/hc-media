@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Lo que dice tu abuela",
+   "title": "«Cómete las zanahorias, <g>que son buenas para la vista</g>»"
+  },
+  {
+   "title": "<g>A medias</g>",
+   "sub": "Solo si te falta vitamina A."
+  },
+  {
+   "title": "El mito nació en <g>la Segunda Guerra Mundial</g>",
+   "sub": "Para tapar el radar británico."
+  },
+  {
+   "title": "Para la vista: <g>revisiones y menos pantalla</g>",
+   "sub": "Y zanahorias, por todo lo demás."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-03T18:00:00"
+}

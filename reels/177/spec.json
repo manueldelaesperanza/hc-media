@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Hay que beber <g>2 litros de agua</g> al día»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "5.604 personas de 23 países. Science."
+  },
+  {
+   "title": "Depende de ti, <g>y mucha viene de la comida</g>",
+   "sub": "Fruta, verdura, sopas, café…"
+  },
+  {
+   "title": "Bebe <g>cuando tengas sed</g>",
+   "sub": "Y más con calor o ejercicio."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-27T18:00:00"
+}

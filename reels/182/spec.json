@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Un huevo al día <g>es demasiado</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "215.618 personas y un metaanálisis de 1,7 millones."
+  },
+  {
+   "title": "Un huevo al día: <g>sin más riesgo</g>",
+   "sub": "De infarto ni ictus. BMJ."
+  },
+  {
+   "title": "Ojo con <g>lo que los acompaña</g>",
+   "sub": "Bacon, embutido y pan blanco."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-30T10:00:00"
+}

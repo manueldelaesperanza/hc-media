@@ -1,0 +1,48 @@
+{
+ "type": "carousel",
+ "image": null,
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Año nuevo",
+   "title": "Tu primera semana: <g>7 días, 7 hábitos</g>",
+   "sub": "Pequeños, con estudios detrás. Guárdalo y empieza hoy."
+  },
+  {
+   "kind": "text",
+   "kicker": "Días 1 y 2",
+   "title": "Camina <g>después de cenar</g> y suma pasos",
+   "body": "Día 1: 10 minutos de paseo tras la cena; bajar el azúcar después de comer ya es un buen motivo. Día 2: unos 2.000 pasos más que ayer."
+  },
+  {
+   "kind": "text",
+   "kicker": "Días 3 y 4",
+   "title": "Fuerza en casa y <g>hora de dormir</g>",
+   "body": "Día 3: 20 minutos de fuerza con una silla y una mochila. Día 4: pon una alarma para irte a la cama, no solo para levantarte."
+  },
+  {
+   "kind": "text",
+   "kicker": "Días 5 y 6",
+   "title": "Verdura <g>en cada comida</g> y una llamada",
+   "body": "Día 5: algo verde en comida y cena. Día 6: llama a alguien a quien hace tiempo que no ves."
+  },
+  {
+   "kind": "text",
+   "kicker": "Día 7",
+   "title": "Elige <g>el que más te ha gustado</g>",
+   "body": "Y repítelo la semana que viene. Uno solo. Los demás ya llegarán."
+  },
+  {
+   "kind": "text",
+   "kicker": "Paciencia",
+   "big": "66",
+   "title": "días tarda de media un hábito",
+   "body": "En un estudio del University College de Londres, los hábitos tardaron de 18 a 254 días en volverse automáticos. Saltarte un día no lo estropea.",
+   "source": "Lally et al., Eur J Soc Psychol, 2010"
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "publish": "2027-01-01T10:00:00"
+}

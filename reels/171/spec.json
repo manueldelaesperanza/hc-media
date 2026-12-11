@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Cenar tarde <g>engorda más</g>»"
+  },
+  {
+   "title": "<g>A medias</g>",
+   "sub": "420 personas, 20 semanas, en Murcia."
+  },
+  {
+   "title": "Comer después de las 15:00: <g>2,2 kg menos</g>",
+   "sub": "Con la misma dieta y las mismas calorías."
+  },
+  {
+   "title": "Esta noche, disfruta. <g>Mañana, pronto</g>",
+   "sub": "El horario cuenta los días normales."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-24T18:00:00"
+}

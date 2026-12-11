@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Lo que dice tu abuela",
+   "title": "«Si te tragas el chicle, <g>se queda 7 años</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "No se digiere, pero sale."
+  },
+  {
+   "title": "En <g>unos días</g>, como todo",
+   "sub": "Pasa por el intestino sin más."
+  },
+  {
+   "title": "Solo da problemas <g>tragando muchísimos</g>",
+   "sub": "Casos de niños que se los tragaban a diario."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-26T18:00:00"
+}

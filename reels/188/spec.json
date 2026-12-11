@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Truco con ciencia",
+   "title": "Camina <g>2 minutos</g> después de comer"
+  },
+  {
+   "title": "Baja el <g>azúcar en sangre</g>",
+   "sub": "Revisión de 7 estudios. Sports Medicine."
+  },
+  {
+   "title": "Incluso <g>de pie</g> ayuda algo",
+   "sub": "Caminar ayuda más."
+  },
+  {
+   "title": "Hoy, <g>paseo de sobremesa</g>",
+   "sub": "Aunque sea por el pasillo."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-02T10:00:00"
+}

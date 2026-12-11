@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Año nuevo",
+   "title": "Hoy es <g>el mejor día</g> para empezar"
+  },
+  {
+   "title": "El «efecto <g>borrón y cuenta nueva</g>»",
+   "sub": "Management Science, 2014."
+  },
+  {
+   "title": "Más gimnasio <g>tras año nuevo</g>",
+   "sub": "Y tras lunes, cumpleaños y meses."
+  },
+  {
+   "title": "Aprovéchalo: <g>elige uno</g>",
+   "sub": "Y apúntate la fecha."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-01T18:00:00"
+}

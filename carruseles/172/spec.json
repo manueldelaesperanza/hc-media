@@ -1,0 +1,49 @@
+{
+ "type": "carousel",
+ "image": null,
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Para hoy",
+   "title": "Resaca: <g>lo que funciona</g> y lo que no",
+   "sub": "Lo que dice la ciencia, para hoy y para Nochevieja. Guárdalo."
+  },
+  {
+   "kind": "text",
+   "kicker": "Lo que no funciona",
+   "big": "0",
+   "title": "remedios con pruebas sólidas",
+   "body": "Una revisión del BMJ analizó 15 ensayos con 8 remedios distintos contra la resaca. Ninguno tuvo pruebas convincentes.",
+   "source": "Pittler et al., BMJ, 2005"
+  },
+  {
+   "kind": "text",
+   "kicker": "Lo que sí cuenta 1",
+   "title": "Bebidas <g>claras</g> mejor que oscuras",
+   "body": "En 95 voluntarios, el bourbon dio más resaca que el vodka con el mismo alcohol en sangre. Las bebidas oscuras tienen hasta 37 veces más congéneres.",
+   "source": "Rohsenow et al., Alcohol Clin Exp Res, 2010"
+  },
+  {
+   "kind": "text",
+   "kicker": "Lo que sí cuenta 2",
+   "title": "Agua entre copas y <g>comer antes</g>",
+   "body": "El alcohol deshidrata y se absorbe más deprisa con el estómago vacío. Un vaso de agua por copa y cenar antes de brindar ayudan."
+  },
+  {
+   "kind": "text",
+   "kicker": "Ojo con esto",
+   "title": "Paracetamol <g>con alcohol, no</g>",
+   "body": "Juntos cargan el hígado. Si necesitas algo para el dolor de cabeza, consulta en la farmacia. Y la «copa para la resaca» solo la retrasa."
+  },
+  {
+   "kind": "text",
+   "kicker": "Lo único seguro",
+   "title": "Beber <g>menos</g>",
+   "body": "La resaca depende sobre todo de cuánto bebes. Dormir y el tiempo hacen el resto."
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "publish": "2026-12-25T10:00:00"
+}

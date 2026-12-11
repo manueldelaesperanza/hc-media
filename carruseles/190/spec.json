@@ -1,0 +1,42 @@
+{
+ "type": "carousel",
+ "image": null,
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Para Reyes",
+   "title": "Regala <g>años de vida</g>",
+   "sub": "Un regalo que no acaba en un cajón: saber cómo envejeces y qué hacer."
+  },
+  {
+   "kind": "text",
+   "kicker": "Qué es",
+   "title": "The Longevity <g>Check-Up</g>",
+   "body": "6 pruebas en una sola mañana en Madrid: edad biológica, DEXA, VO₂ máx, analítica de más de 75 biomarcadores, HRV y fuerza de agarre."
+  },
+  {
+   "kind": "text",
+   "kicker": "Por qué",
+   "big": "×5",
+   "title": "mortalidad con la peor forma física",
+   "body": "En 122.007 pruebas de esfuerzo, la peor forma cardiorrespiratoria se asoció con unas 5 veces más mortalidad que la mejor. Lo que no se mide, no se mejora.",
+   "source": "Mandsager et al., JAMA Netw Open, 2018"
+  },
+  {
+   "kind": "text",
+   "kicker": "Y después",
+   "title": "Un plan <g>de 12 meses</g>",
+   "body": "Informe médico revisado en persona y un protocolo de entrenamiento, sueño y alimentación hecho con sus datos."
+  },
+  {
+   "kind": "text",
+   "kicker": "Cómo regalarlo",
+   "title": "Toda la información, <g>en el enlace de la bio</g>",
+   "body": "Para tus padres, tu pareja o para ti. Un buen propósito de año nuevo empieza por saber desde dónde partes."
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "publish": "2027-01-03T10:00:00"
+}

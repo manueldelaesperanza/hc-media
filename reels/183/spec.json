@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Test",
+   "title": "¿Cuántas <g>flexiones</g> seguidas haces?"
+  },
+  {
+   "title": "Más de 40: <g>−96%</g>",
+   "sub": "De infartos frente a menos de 10."
+  },
+  {
+   "title": "1.104 bomberos, <g>10 años</g>",
+   "sub": "JAMA Network Open, 2019."
+  },
+  {
+   "title": "Empieza <g>apoyando las rodillas</g>",
+   "sub": "Y suma una más cada semana."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-30T18:00:00"
+}

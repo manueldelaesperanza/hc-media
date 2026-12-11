@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Test",
+   "title": "¿Te sientas en el suelo y te levantas <g>sin manos</g>?"
+  },
+  {
+   "title": "Empiezas con <g>10 puntos</g>",
+   "sub": "Restas 1 por cada apoyo: mano, rodilla…"
+  },
+  {
+   "title": "Menos de 4: <g>de 5 a 6 veces más mortalidad</g>",
+   "sub": "2.002 adultos de 51 a 80 años."
+  },
+  {
+   "title": "Cada punto, <g>−21%</g>",
+   "sub": "Fuerza, equilibrio y flexibilidad."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-27T10:00:00"
+}

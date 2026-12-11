@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Estira antes de correr, <g>que te lesionas</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "1.538 reclutas, 12 semanas."
+  },
+  {
+   "title": "Estirar <g>no evitó lesiones</g>",
+   "sub": "Med Sci Sports Exerc, 2000."
+  },
+  {
+   "title": "Mejor: <g>calentar moviéndote</g>",
+   "sub": "5 minutos de trote suave."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-31T18:00:00"
+}

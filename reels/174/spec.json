@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Una copa de vino al día <g>es buena para el corazón</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "107 estudios, 4,8 millones de personas."
+  },
+  {
+   "title": "Beber poco <g>no alargó la vida</g>",
+   "sub": "Frente a quien nunca bebió."
+  },
+  {
+   "title": "Si bebes, <g>que sea poco</g>",
+   "sub": "Pero no por salud."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2026-12-26T10:00:00"
+}

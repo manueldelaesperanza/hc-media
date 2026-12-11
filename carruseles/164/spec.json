@@ -1,0 +1,56 @@
+{
+ "type": "carousel",
+ "image": null,
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Para la comida familiar",
+   "title": "5 consejos de tu abuela que <g>la ciencia confirma</g>",
+   "sub": "Llevaba razón más veces de las que crees. Guárdalo y enséñaselo."
+  },
+  {
+   "kind": "text",
+   "kicker": "1 · «Cómete la verdura»",
+   "big": "−31%",
+   "title": "mortalidad con 800 g de fruta y verdura al día",
+   "body": "Un metaanálisis de 95 estudios encontró el mayor beneficio con unas 10 raciones diarias de fruta y verdura.",
+   "source": "Aune et al., Int J Epidemiol, 2017"
+  },
+  {
+   "kind": "text",
+   "kicker": "2 · «Sal a que te dé el aire»",
+   "big": "2 h",
+   "title": "a la semana en la naturaleza",
+   "body": "En 19.806 personas, pasar al menos 120 minutos semanales en espacios naturales se asoció con mejor salud y bienestar.",
+   "source": "White et al., Sci Rep, 2019"
+  },
+  {
+   "kind": "text",
+   "kicker": "3 · «Llama a tu madre»",
+   "big": "+50%",
+   "title": "de supervivencia con buenas relaciones",
+   "body": "Un metaanálisis de 148 estudios con 308.849 personas: quienes tenían relaciones sociales más fuertes tenían un 50% más de probabilidad de seguir vivos.",
+   "source": "Holt-Lunstad et al., PLoS Med, 2010"
+  },
+  {
+   "kind": "text",
+   "kicker": "4 · «Ten algo que hacer»",
+   "big": "×2,4",
+   "title": "mortalidad sin propósito en la vida",
+   "body": "En 6.985 adultos de más de 50 años, quienes tenían menos propósito vital tuvieron 2,4 veces más mortalidad.",
+   "source": "Alimujiang et al., JAMA Netw Open, 2019"
+  },
+  {
+   "kind": "text",
+   "kicker": "5 · «Vete a dormir, que es tarde»",
+   "big": "+12%",
+   "title": "mortalidad durmiendo poco",
+   "body": "Un metaanálisis de 16 estudios con 1,3 millones de personas: dormir menos de 6 horas se asoció con un 12% más de mortalidad.",
+   "source": "Cappuccio et al., Sleep, 2010"
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "publish": "2026-12-21T10:00:00"
+}
