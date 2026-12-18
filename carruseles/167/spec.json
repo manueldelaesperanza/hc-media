@@ -1,0 +1,56 @@
+{
+ "type": "carousel",
+ "image": null,
+ "slides": [
+  {
+   "kind": "news",
+   "label": "LONGEVIDAD HOY · 22 DIC",
+   "title": "No todo lo procesado es igual: <g>importa la calidad</g>",
+   "size": 80,
+   "sub": "Un estudio de Harvard con más de 203.000 adultos, publicado en diciembre en el European Heart Journal."
+  },
+  {
+   "kind": "text",
+   "kicker": "El estudio",
+   "big": "203.000",
+   "bigsize": 170,
+   "title": "adultos seguidos durante décadas",
+   "body": "Enfermeras y profesionales sanitarios de EE. UU. que contaron con regularidad qué comían. Se separó la dieta por dos cosas: si era vegetal sana o poco sana, y si era muy procesada o no.",
+   "source": "Wang et al., European Heart Journal, diciembre 2026"
+  },
+  {
+   "kind": "text",
+   "kicker": "Sana, aunque venga en paquete",
+   "big": "−33%",
+   "bigsize": 190,
+   "title": "de diabetes tipo 2",
+   "body": "Una dieta vegetal sana con muchos procesados (pan integral de paquete, cereales integrales, bebida vegetal enriquecida, fruta y verdura en conserva) se asoció con un 33% menos de diabetes, un 14% menos de enfermedad cardiaca y un 11% menos de muerte prematura."
+  },
+  {
+   "kind": "text",
+   "kicker": "Poco sana, aunque sea casera",
+   "big": "+17%",
+   "bigsize": 190,
+   "title": "de enfermedad cardiaca",
+   "body": "Una dieta vegetal poco sana y casi sin procesados (arroz blanco, zumo, patatas, dulces caseros) se asoció con un 17% más de enfermedad cardiaca y un 11% más de diabetes. Con refrescos, patatas fritas y bollería de paquete, peor."
+  },
+  {
+   "kind": "text",
+   "kicker": "Con perspectiva",
+   "title": "Es un estudio <g>observacional</g>",
+   "size": 66,
+   "body": "Muestra asociaciones, no causas, y la dieta la contaron los propios participantes. Los autores ajustaron por tabaco, ejercicio y antecedentes familiares, pero puede quedar algún factor sin controlar."
+  },
+  {
+   "kind": "text",
+   "kicker": "Qué hacer",
+   "title": "Mira qué comes, <g>no solo si viene en paquete</g>",
+   "size": 66,
+   "body": "Legumbre de bote, verdura congelada o pan 100% integral, sí. Zumos, dulces y patatas, aunque sean caseros, con moderación. Para estas fiestas: lo que llena el plato cuenta más que la etiqueta."
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "publish": "2026-12-22T18:00:00"
+}
