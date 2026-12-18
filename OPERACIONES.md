@@ -92,3 +92,10 @@ El espacio de trabajo de Claude se reinicia sin aviso: TODO lo que haga falta de
 - Quincena 164–191: planes/contenido_164_191.py (21 reels de 8 s, 5 carruseles; serie abuela, secuelas de vino y huevos, 4 tests, propósitos), prompts en planes/prompts-2026-12-21.md, música musica/freepd/165…191.wav. Longevidad Hoy 167 (22 dic) y 181 (29 dic) se eligen los viernes 18 y el 23 dic.
 - Imágenes 164–191 hechas en ChatGPT (cola runner2.js, 26/26 sin fallos, ~08:14–08:40 UTC). Render: 5 carruseles (hl164, hl172, hl178, hl186, hl190) y 21 reels de 8 s con música. imgpos: 166 "50% 80%"; 182, 184, 187, 191 "50% 92%". Música 180 cambiada a New Hero in Town (Cha-Cha Ender dura 4,9 s y cortaba el reel).
 - Metricool: 26 publicaciones del 21 dic al 3 ene, IG+FB, autoPublish, sin duplicados previos (ids 463592424–463594728).
+
+## 18 dic · Viernes: métricas y Longevidad Hoy 167
+- Reels 11–17 dic (11, todos de 8 s): mediana de alcance 8 (semana anterior 12). Picos: «Pesas en mujeres» 98, «Jamón ibérico» 39, «Leche entera» 21. Flojos: pulso 2, detox 3, gambas 3, AOVE 3. Funciona el mito cotidiano con polémica o identidad (mujeres y fuerza, jamón, leche entera); los tests de reloj y el marisco, no. Envíos y guardados: 0.
+- Carruseles 4–16 dic: alcance 3–8 (mejor, frutos secos 12 dic con 8 y 3 guardados). Sin cambios.
+- Meta Ads: sin campañas (no hay presupuesto aprobado).
+- Longevidad Hoy 167 (mar 22 dic 18:00, IG+FB, autoPublish, id 474066972): calidad de la dieta y ultraprocesados (Wang et al., Harvard, European Heart Journal, 13 dic 2026; >203.000 adultos). Alternativa descartada: revisión de Gaesser y Sallis (Mayo Clinic Proceedings, nov 2026, moverse pesa más que la dieta), de hace 5 semanas; queda como reserva.
+- Para la quincena 4–17 ene: más mitos de comida española y de fuerza en mujeres; menos tests con reloj. Probar Trial Reels con 2–3 piezas.
