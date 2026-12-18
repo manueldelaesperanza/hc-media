@@ -95,7 +95,7 @@ El espacio de trabajo de Claude se reinicia sin aviso: TODO lo que haga falta de
 
 ## 18 dic · Viernes: métricas y Longevidad Hoy 167
 - Reels 11–17 dic (11, todos de 8 s): mediana de alcance 8 (semana anterior 12). Picos: «Pesas en mujeres» 98, «Jamón ibérico» 39, «Leche entera» 21. Flojos: pulso 2, detox 3, gambas 3, AOVE 3. Funciona el mito cotidiano con polémica o identidad (mujeres y fuerza, jamón, leche entera); los tests de reloj y el marisco, no. Envíos y guardados: 0.
-- Carruseles 4–16 dic: alcance 3–8 (mejor, frutos secos 12 dic con 8 y 3 guardados). Sin cambios.
+- Carruseles 4–16 dic: alcance 3–8 (mejor, «Las 6 pruebas que mejor dicen cómo envejeces» del 12 dic, el del Check-Up, con 8 y 3 guardados). Sin cambios.
 - Meta Ads: sin campañas (no hay presupuesto aprobado).
 - Longevidad Hoy 167 (mar 22 dic 18:00, IG+FB, autoPublish, id 474066972): calidad de la dieta y ultraprocesados (Wang et al., Harvard, European Heart Journal, 13 dic 2026; >203.000 adultos). Alternativa descartada: revisión de Gaesser y Sallis (Mayo Clinic Proceedings, nov 2026, moverse pesa más que la dieta), de hace 5 semanas; queda como reserva.
 - Para la quincena 4–17 ene: más mitos de comida española y de fuerza en mujeres; menos tests con reloj. Probar Trial Reels con 2–3 piezas.
