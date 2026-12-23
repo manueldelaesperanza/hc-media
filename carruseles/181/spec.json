@@ -1,0 +1,56 @@
+{
+ "type": "carousel",
+ "image": null,
+ "slides": [
+  {
+   "kind": "news",
+   "label": "LONGEVIDAD HOY · 29 DIC",
+   "title": "Un análisis de sangre que busca <g>100 tipos de cáncer</g>",
+   "size": 80,
+   "sub": "La FDA aprobó el 15 de diciembre el primer test de detección de múltiples cánceres, para mayores de 50 años. Lo que promete y lo que todavía no."
+  },
+  {
+   "kind": "text",
+   "kicker": "Cómo funciona",
+   "big": "1 tubo",
+   "bigsize": 170,
+   "title": "de sangre",
+   "body": "El test, llamado Galleri, busca en la sangre fragmentos de ADN que sueltan las células tumorales, por sus marcas químicas (metilación). Si encuentra una señal, indica de qué órgano podría venir para orientar las pruebas siguientes.",
+   "source": "FDA, aprobación del 15 de diciembre de 2026"
+  },
+  {
+   "kind": "text",
+   "kicker": "Lo que hace bien",
+   "big": "0,15%",
+   "bigsize": 190,
+   "title": "de falsas alarmas",
+   "body": "En el estudio PATHFINDER 2, con unos 35.000 adultos, solo el 0,15% de quienes no tenían cáncer dio positivo. Y alrededor de 3 de cada 4 alertas se confirmaron como cáncer."
+  },
+  {
+   "kind": "text",
+   "kicker": "Lo que todavía falla",
+   "big": "1 de 3",
+   "bigsize": 190,
+   "title": "cánceres detectados",
+   "body": "En los dos grandes estudios (más de 175.000 personas en EE. UU., Canadá y Reino Unido) detectó en torno a 1 de cada 3 cánceres diagnosticados en el año siguiente. La propia FDA avisa: un resultado negativo no descarta un cáncer."
+  },
+  {
+   "kind": "text",
+   "kicker": "Con perspectiva",
+   "title": "Aún no sabemos si <g>salva vidas</g>",
+   "size": 66,
+   "body": "Falta demostrar que detectar antes con este test reduzca la mortalidad, y no está claro cada cuánto habría que repetirlo. No sustituye a la mamografía, la colonoscopia ni la citología: se suma a ellas."
+  },
+  {
+   "kind": "text",
+   "kicker": "Qué hacer",
+   "title": "Lo que sí funciona, <g>hoy</g>",
+   "size": 66,
+   "body": "Haz los cribados que te tocan por edad, consulta cualquier síntoma nuevo y cuida lo que más baja el riesgo: no fumar, poco o nada de alcohol, moverte y mantener un peso sano. Si te interesa este test, háblalo con tu médico."
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "publish": "2026-12-29T18:00:00"
+}
