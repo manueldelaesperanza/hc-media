@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Enero sin alcohol",
+   "title": "Un mes sin beber, <g>¿sirve de algo?</g>"
+  },
+  {
+   "title": "<g>Sí</g>, y se nota en un mes",
+   "sub": "94 bebedores moderados lo probaron."
+  },
+  {
+   "title": "Resistencia a la insulina <g>−26%</g>",
+   "sub": "Y bajaron tensión y peso."
+  },
+  {
+   "title": "Lo difícil es <g>febrero</g>",
+   "sub": "Beber menos, todo el año."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-04T18:00:00"
+}

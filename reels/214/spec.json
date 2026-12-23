@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Una copa <g>me ayuda a dormir</g>»"
+  },
+  {
+   "title": "<g>A medias</g>",
+   "sub": "Te duermes antes…"
+  },
+  {
+   "title": "…pero <g>duermes peor</g>",
+   "sub": "Más despertares en la segunda mitad."
+  },
+  {
+   "title": "Para dormir: <g>la copa, temprano o nada</g>",
+   "sub": "Y la cena, ligera."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-15T10:00:00"
+}

@@ -1,0 +1,43 @@
+{
+ "type": "carousel",
+ "image": null,
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "En pleno invierno",
+   "title": "Sauna: <g>lo que dice la ciencia</g>",
+   "sub": "Los finlandeses la toman casi a diario. ¿Alarga la vida? Esto es lo que sabemos y lo que no."
+  },
+  {
+   "kind": "text",
+   "kicker": "El estudio",
+   "big": "2.315",
+   "title": "hombres seguidos 20 años",
+   "body": "En el estudio de Kuopio, en Finlandia, se preguntó a hombres de 42 a 60 años cuántas veces iban a la sauna por semana y se les siguió unos 20 años.",
+   "source": "Laukkanen et al., JAMA Intern Med, 2015"
+  },
+  {
+   "kind": "text",
+   "kicker": "El resultado",
+   "big": "−40%",
+   "title": "mortalidad con 4–7 sesiones",
+   "body": "Frente a una vez por semana, 2 o 3 sesiones se asociaron con un 24% menos de mortalidad, y 4 a 7 sesiones con un 40% menos. La muerte súbita cardiaca bajó un 63%."
+  },
+  {
+   "kind": "text",
+   "kicker": "Con perspectiva",
+   "title": "Finlandeses, hombres <g>y observacional</g>",
+   "body": "Solo hombres de una región de Finlandia, donde la sauna es parte de la vida diaria. Quien va más a la sauna puede tener más tiempo, menos estrés o mejor salud de partida."
+  },
+  {
+   "kind": "text",
+   "kicker": "Si vas",
+   "title": "Cómo hacerlo <g>con cabeza</g>",
+   "body": "Sesiones de 15 a 20 minutos a unos 80 °C, bebe agua, nada de alcohol y sal si te mareas. Si tienes problemas de corazón o tensión, consúltalo antes con tu médico."
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "publish": "2027-01-16T10:00:00"
+}

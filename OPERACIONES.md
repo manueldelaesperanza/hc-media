@@ -99,3 +99,15 @@ El espacio de trabajo de Claude se reinicia sin aviso: TODO lo que haga falta de
 - Meta Ads: sin campañas (no hay presupuesto aprobado).
 - Longevidad Hoy 167 (mar 22 dic 18:00, IG+FB, autoPublish, id 474066972): calidad de la dieta y ultraprocesados (Wang et al., Harvard, European Heart Journal, 13 dic 2026; >203.000 adultos). Alternativa descartada: revisión de Gaesser y Sallis (Mayo Clinic Proceedings, nov 2026, moverse pesa más que la dieta), de hace 5 semanas; queda como reserva.
 - Para la quincena 4–17 ene: más mitos de comida española y de fuerza en mujeres; menos tests con reloj. Probar Trial Reels con 2–3 piezas.
+
+## 2026-12-23 (miércoles) · Cierre de año
+
+- Longevidad Hoy 181 (mar 29 dic 18:00, IG+FB, autoPublish, id 481921887): la FDA aprueba el análisis Galleri (15 dic). Reserva: guía de prevención ACC/AHA de diciembre de 2026. Descartado: estudio IARC sobre la hora del ejercicio (débil).
+- Revisión del trimestre (28 sep–22 dic):
+  - HC Instagram: 88 reels, mediana de alcance 18 (oct) → 8 (nov) → 6 (dic). 76 carruseles con mediana de 5–7. Seguidores de 2 a 14. Envíos 0, guardados 1. Mejores: abuelos y nietos 119, vino 107, pesas en mujeres 99, pata coja 96, AOVE 67, huevos 66.
+  - TLW Instagram: 23 reels, mediana de alcance 179 (más de 10 veces HC). Seguidores de 31 a 65. Mejores: la finca 424, vídeo completo 406 (7.313 reproducciones), 5 pilares 267.
+  - Meta Ads: 0 € en ambas marcas. Cuenta personal de Manuel: no está en Metricool.
+  - Conclusión: las imágenes reales de personas reales (TLW) superan con mucho a los reels de texto con imagen de IA de HC. Propuesta: grabaciones reales, Manuel a cámara y Trial Reels. Formatos que ganan: familia, tests para hacer en casa, fuerza en mujeres y mitos de comida española.
+  - Pendiente para Manuel: los textos de los reels de TLW todavía dicen «Más de 75 biomarcadores».
+- Quincena 4–17 ene preparada (192–219): planes/contenido_192_219.py (26 piezas; LH 195 y 209 se eligen los viernes 1 y 8 ene), planes/prompts-2027-01-04.md y música de 21 reels. Faltan las imágenes (requieren el Mac enlazado), el render y la programación.
+- Recordatorios de 2027: propuestos a Manuel, pendientes de su visto bueno.

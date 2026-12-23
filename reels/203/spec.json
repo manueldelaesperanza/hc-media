@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Lo que dice tu abuela",
+   "title": "«No leas con poca luz, <g>que te quedas ciego</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "Cansa la vista, pero no la daña."
+  },
+  {
+   "title": "El cansancio <g>se pasa</g>",
+   "sub": "Al descansar o encender la luz."
+  },
+  {
+   "title": "Para la vista: <g>pausas y aire libre</g>",
+   "sub": "Y revisiones periódicas."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-09T18:00:00"
+}

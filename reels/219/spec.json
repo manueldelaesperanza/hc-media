@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "¿Cuánto tiempo <g>ganas al dejar de fumar</g>?"
+  },
+  {
+   "title": "Mucho, <g>a cualquier edad</g>",
+   "sub": "Lo midieron en 1,5 millones de personas."
+  },
+  {
+   "title": "Dejarlo antes de los 40: <g>casi como no haber fumado</g>",
+   "sub": "Recuperas la mayor parte."
+  },
+  {
+   "title": "La mitad del beneficio, <g>en 3 años</g>",
+   "sub": "Pide ayuda: funciona mejor."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-17T18:00:00"
+}

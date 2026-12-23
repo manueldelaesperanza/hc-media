@@ -1,0 +1,51 @@
+{
+ "type": "carousel",
+ "image": null,
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Repaso",
+   "title": "5 mitos que <g>nos creímos en 2026</g>",
+   "sub": "Los que más compartisteis este año, en un solo carrusel. Guárdalo para la próxima comida familiar."
+  },
+  {
+   "kind": "text",
+   "kicker": "1 · «Una copa de vino al día es sana»",
+   "title": "<g>Mito</g>",
+   "body": "Un metaanálisis de 107 estudios con 4,8 millones de personas no encontró que beber poco alargue la vida frente a no haber bebido nunca.",
+   "source": "Zhao et al., JAMA Netw Open, 2023"
+  },
+  {
+   "kind": "text",
+   "kicker": "2 · «Un huevo al día sube el colesterol»",
+   "title": "<g>Mito</g>",
+   "body": "En 215.618 personas seguidas durante décadas, comer hasta un huevo al día no se asoció con más infartos ni ictus.",
+   "source": "Drouin-Chartier et al., BMJ, 2020"
+  },
+  {
+   "kind": "text",
+   "kicker": "3 · «El virgen extra no es para freír»",
+   "title": "<g>Mito</g>",
+   "body": "Al calentar 10 aceites de cocina durante horas, el de oliva virgen extra fue el que menos compuestos dañinos formó.",
+   "source": "De Alzaa et al., Acta Sci Nutr Health, 2018"
+  },
+  {
+   "kind": "text",
+   "kicker": "4 · «La leche entera engorda»",
+   "title": "<g>Mito</g>",
+   "body": "En 11 de 16 estudios, quienes tomaban más lácteos enteros tenían menos obesidad. Son observacionales, pero el miedo no se sostiene.",
+   "source": "Kratz et al., Eur J Nutr, 2013"
+  },
+  {
+   "kind": "text",
+   "kicker": "5 · «El jamón ibérico es tan sano como el aceite»",
+   "title": "<g>A medias</g>",
+   "body": "Su grasa tiene ácido oleico, pero sigue siendo carne procesada: cada 50 g diarios se asociaron con un 18% más de riesgo de cáncer colorrectal. Para los días señalados.",
+   "source": "IARC, 2015"
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "publish": "2027-01-10T10:00:00"
+}

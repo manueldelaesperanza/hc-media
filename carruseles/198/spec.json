@@ -1,0 +1,51 @@
+{
+ "type": "carousel",
+ "image": null,
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Para ellas",
+   "title": "Mujeres y pesas: <g>5 razones con datos</g>",
+   "sub": "El reel de «no quiero ponerme enorme» fue de los más vistos del año. Aquí va la segunda parte."
+  },
+  {
+   "kind": "text",
+   "kicker": "1 · Más beneficio con menos tiempo",
+   "big": "−19%",
+   "title": "mortalidad en mujeres",
+   "body": "En 412.413 adultos, entrenar fuerza cada semana se asoció con un 19% menos de mortalidad en mujeres y un 11% en hombres.",
+   "source": "Ji et al., JACC, 2024"
+  },
+  {
+   "kind": "text",
+   "kicker": "2 · Huesos",
+   "title": "La densidad ósea <g>sube</g>",
+   "body": "En el ensayo LIFTMOR, 101 mujeres posmenopáusicas con osteopenia u osteoporosis entrenaron con cargas altas 2 veces por semana durante 8 meses. Su densidad en la columna mejoró, mientras que en el grupo control bajó, y sin fracturas.",
+   "source": "Watson et al., J Bone Miner Res, 2018"
+  },
+  {
+   "kind": "text",
+   "kicker": "3 · Con poco basta",
+   "big": "30–60",
+   "title": "minutos a la semana",
+   "body": "Un metaanálisis de 16 estudios encontró el mayor beneficio con 30 a 60 minutos semanales de fuerza: entre un 10% y un 20% menos de mortalidad.",
+   "source": "Momma et al., Br J Sports Med, 2022"
+  },
+  {
+   "kind": "text",
+   "kicker": "4 · No te pondrás enorme",
+   "title": "Ganar mucho músculo <g>lleva años</g>",
+   "body": "Las mujeres ganan músculo en proporción parecida a los hombres, pero mucho menos en cantidad. Lo que sí ganan: fuerza, autonomía y un músculo que a partir de los 40 se pierde si no se trabaja."
+  },
+  {
+   "kind": "text",
+   "kicker": "5 · Cómo empezar",
+   "title": "Dos sesiones, <g>cuerpo entero</g>",
+   "body": "Sentadilla, empuje, tirón y bisagra de cadera. Cargas que te dejen a 1–3 repeticiones del fallo, técnica antes que peso y, si tienes osteoporosis, con supervisión."
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "publish": "2027-01-07T10:00:00"
+}

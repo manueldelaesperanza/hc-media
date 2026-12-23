@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Test",
+   "title": "¿Cuánto tardas en <g>caminar 4 metros</g>?"
+  },
+  {
+   "title": "A tu ritmo normal, <g>con cronómetro</g>",
+   "sub": "Desde parado."
+  },
+  {
+   "title": "Más de 1 m/s: <g>vida más larga</g>",
+   "sub": "34.485 mayores de 65 años."
+  },
+  {
+   "title": "La velocidad <g>se entrena</g>",
+   "sub": "Fuerza de piernas y paseos."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-14T18:00:00"
+}

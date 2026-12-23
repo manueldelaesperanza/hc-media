@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Correr <g>destroza las rodillas</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "17 estudios, 114.829 personas."
+  },
+  {
+   "title": "Artrosis: <g>3,5% en corredores</g>",
+   "sub": "Frente al 10,2% de los sedentarios."
+  },
+  {
+   "title": "Lo que daña es <g>el exceso</g>",
+   "sub": "En competición, 13,3%."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-08T18:00:00"
+}

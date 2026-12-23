@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Con osteoporosis, <g>nada de pesas</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "Lo probaron con cargas altas."
+  },
+  {
+   "title": "8 meses de pesas: <g>más hueso, sin fracturas</g>",
+   "sub": "101 mujeres posmenopáusicas."
+  },
+  {
+   "title": "Fuerza, <g>con supervisión</g>",
+   "sub": "Técnica antes que peso."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-11T18:00:00"
+}

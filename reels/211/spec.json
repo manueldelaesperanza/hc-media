@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Lo que dice tu abuela",
+   "title": "«Ponte el gorro, <g>que el calor se va por la cabeza</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "La cabeza no pierde más que el resto."
+  },
+  {
+   "title": "Cada zona <g>pierde según su tamaño</g>",
+   "sub": "La cabeza es en torno a un 10%."
+  },
+  {
+   "title": "Abrígate <g>entero</g>",
+   "sub": "El gorro, también."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-13T18:00:00"
+}

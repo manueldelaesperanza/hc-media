@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«El aceite de oliva engorda, <g>mejor poco</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "Lo probó un ensayo español."
+  },
+  {
+   "title": "Con AOVE sin límite: <g>no engordaron</g>",
+   "sub": "7.447 personas, casi 5 años."
+  },
+  {
+   "title": "Riega el plato <g>sin miedo</g>",
+   "sub": "Lo que engorda es lo que acompaña."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-16T18:00:00"
+}

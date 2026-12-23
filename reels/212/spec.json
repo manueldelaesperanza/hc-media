@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Las sentadillas profundas <g>son malas para las rodillas</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "Una revisión de la biomecánica."
+  },
+  {
+   "title": "Bajar hondo <g>no aumentó el riesgo</g>",
+   "sub": "Con buena técnica y carga adecuada."
+  },
+  {
+   "title": "Baja <g>hasta donde controles</g>",
+   "sub": "Y sube el peso poco a poco."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-14T10:00:00"
+}

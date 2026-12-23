@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«El café <g>deshidrata</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "Lo compararon con agua, 3 días."
+  },
+  {
+   "title": "4 tazas al día <g>hidratan igual</g>",
+   "sub": "50 hombres que tomaban café a diario."
+  },
+  {
+   "title": "Cuenta como <g>líquido</g>",
+   "sub": "Con moderación."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-08T10:00:00"
+}

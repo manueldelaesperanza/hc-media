@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Ya es tarde <g>para empezar a hacer ejercicio</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "315.059 adultos lo desmienten."
+  },
+  {
+   "title": "Empezar entre los 40 y los 61: <g>−35% de mortalidad</g>",
+   "sub": "Como si siempre hubieran entrenado."
+  },
+  {
+   "title": "El mejor día <g>es hoy</g>",
+   "sub": "Empieza con poco."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-15T18:00:00"
+}

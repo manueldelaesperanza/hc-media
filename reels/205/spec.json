@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "¿Se recupera el sueño <g>el fin de semana</g>?"
+  },
+  {
+   "title": "<g>A medias</g>",
+   "sub": "43.880 suecos, 13 años."
+  },
+  {
+   "title": "Dormir poco y recuperar: <g>igual que dormir 7 h</g>",
+   "sub": "En menores de 65 años."
+  },
+  {
+   "title": "Lo ideal: <g>7 horas todos los días</g>",
+   "sub": "Recuperar es el plan B."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-10T18:00:00"
+}

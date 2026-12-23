@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Lo que dice tu abuela",
+   "title": "«Lentejas: <g>si quieres las comes…</g>»"
+  },
+  {
+   "title": "…y si no, <g>te lo pierdes</g>",
+   "sub": "Las legumbres alargan la vida."
+  },
+  {
+   "title": "Cada 20 g al día: <g>−8% de mortalidad</g>",
+   "sub": "En mayores de 70, en 4 países."
+  },
+  {
+   "title": "Legumbre, <g>3 o 4 veces por semana</g>",
+   "sub": "De bote también vale."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-09T10:00:00"
+}

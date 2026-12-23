@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«A los 90 <g>ya no se gana músculo</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "Lo probaron en una residencia."
+  },
+  {
+   "title": "8 semanas de pesas: <g>+174% de fuerza</g>",
+   "sub": "Con 90 años de media."
+  },
+  {
+   "title": "Nunca es tarde <g>para la fuerza</g>",
+   "sub": "Empieza con supervisión."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-05T10:00:00"
+}

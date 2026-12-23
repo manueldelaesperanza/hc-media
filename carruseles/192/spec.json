@@ -1,0 +1,48 @@
+{
+ "type": "carousel",
+ "image": null,
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Antes de empezar el año",
+   "title": "4 pruebas para hacerte <g>en casa</g>",
+   "sub": "Sin aparatos y en cinco minutos. Apunta tus resultados y repítelas en abril."
+  },
+  {
+   "kind": "text",
+   "kicker": "1 · Equilibrio",
+   "big": "10 s",
+   "title": "a la pata coja",
+   "body": "En 1.702 adultos de 51 a 75 años, quienes no aguantaron 10 segundos tuvieron un 84% más de riesgo de morir en los 7 años siguientes.",
+   "source": "Araujo et al., Br J Sports Med, 2022"
+  },
+  {
+   "kind": "text",
+   "kicker": "2 · Fuerza, equilibrio y flexibilidad",
+   "big": "0–10",
+   "title": "sentarte y levantarte del suelo",
+   "body": "Empiezas con 10 puntos y restas uno por cada apoyo. En 4.282 adultos seguidos unos 12 años, sacar de 0 a 4 se asoció con 6 veces más riesgo de muerte cardiovascular que sacar un 10.",
+   "source": "Araújo et al., Eur J Prev Cardiol, 2025"
+  },
+  {
+   "kind": "text",
+   "kicker": "3 · Fuerza de piernas",
+   "big": "×2",
+   "title": "levantarte 5 veces de una silla",
+   "body": "Brazos cruzados y lo más rápido que puedas. En una revisión con 28.036 personas, el cuarto más lento tuvo casi el doble de mortalidad que el más rápido.",
+   "source": "Cooper et al., BMJ, 2010"
+  },
+  {
+   "kind": "text",
+   "kicker": "4 · Grasa abdominal",
+   "big": "< 0,5",
+   "title": "tu cintura entre tu altura",
+   "body": "Mide la cintura a la altura del ombligo y divídela entre tu altura. Por debajo de 0,5 es lo deseable: la cintura, menos de la mitad de tu altura.",
+   "source": "Ashwell et al., Obes Rev, 2012"
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "publish": "2027-01-04T10:00:00"
+}

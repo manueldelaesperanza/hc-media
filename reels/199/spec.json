@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Come cada 3 horas, <g>que activa el metabolismo</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "Lo compararon con las mismas calorías."
+  },
+  {
+   "title": "6 comidas o 3: <g>mismo peso perdido</g>",
+   "sub": "8 semanas, 16 adultos."
+  },
+  {
+   "title": "Come <g>las veces que te sienten bien</g>",
+   "sub": "Lo que cuenta es qué y cuánto."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-07T18:00:00"
+}

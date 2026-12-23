@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Vuelta al gimnasio",
+   "title": "¿El cardio en ayunas <g>quema más grasa</g>?"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "Lo compararon en 20 mujeres."
+  },
+  {
+   "title": "En ayunas o comida: <g>misma grasa perdida</g>",
+   "sub": "4 semanas, mismas calorías."
+  },
+  {
+   "title": "Entrena <g>cuando mejor te siente</g>",
+   "sub": "La constancia es lo que cuenta."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-11T10:00:00"
+}

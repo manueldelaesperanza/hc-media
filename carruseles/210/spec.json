@@ -1,0 +1,64 @@
+{
+ "type": "carousel",
+ "image": null,
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Cuesta de enero",
+   "title": "6 hábitos de longevidad <g>que no cuestan nada</g>",
+   "sub": "Sin gimnasio, sin suplementos y sin aparatos. Solo constancia."
+  },
+  {
+   "kind": "text",
+   "kicker": "1 · Escaleras",
+   "big": "−24%",
+   "title": "mortalidad",
+   "body": "En 480.479 personas, subir escaleras con regularidad se asoció con un 24% menos de mortalidad y un 39% menos de muerte cardiovascular.",
+   "source": "Paddock et al., ESC Preventive Cardiology, 2024"
+  },
+  {
+   "kind": "text",
+   "kicker": "2 · Paseo tras comer",
+   "big": "2 min",
+   "title": "bastan",
+   "body": "En 7 estudios, caminar suave entre 2 y 5 minutos después de comer bajó el pico de azúcar frente a quedarse sentado.",
+   "source": "Buffey et al., Sports Med, 2022"
+  },
+  {
+   "kind": "text",
+   "kicker": "3 · Fuerza en casa",
+   "big": "30–60",
+   "title": "minutos a la semana",
+   "body": "Sentadillas, flexiones apoyando las rodillas o una mochila con libros. Con 30 a 60 minutos semanales, entre un 10% y un 20% menos de mortalidad.",
+   "source": "Momma et al., Br J Sports Med, 2022"
+  },
+  {
+   "kind": "text",
+   "kicker": "4 · Dormir",
+   "big": "7 h",
+   "title": "cada noche",
+   "body": "Dormir menos de 6 horas se asoció con un 12% más de mortalidad en 1,3 millones de personas. Misma hora de acostarte, también el fin de semana.",
+   "source": "Cappuccio et al., Sleep, 2010"
+  },
+  {
+   "kind": "text",
+   "kicker": "5 · Paso ligero",
+   "big": "−24%",
+   "title": "al caminar rápido",
+   "body": "En 50.225 caminantes, ir a paso ligero se asoció con un 24% menos de mortalidad que ir despacio. Puedes hablar, pero no cantar.",
+   "source": "Stamatakis et al., Br J Sports Med, 2018"
+  },
+  {
+   "kind": "text",
+   "kicker": "6 · Gente",
+   "big": "+50%",
+   "title": "de supervivencia",
+   "body": "En 148 estudios, quienes tenían relaciones sociales más fuertes tuvieron un 50% más de probabilidad de seguir vivos. Llama a alguien hoy.",
+   "source": "Holt-Lunstad et al., PLoS Med, 2010"
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "publish": "2027-01-13T10:00:00"
+}

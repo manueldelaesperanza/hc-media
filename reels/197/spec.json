@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Después de las fiestas",
+   "title": "¿Cuánto <g>se engorda</g> en Navidad?"
+  },
+  {
+   "title": "Menos de lo que crees: <g>0,4 kg</g>",
+   "sub": "De media, en 195 adultos."
+  },
+  {
+   "title": "El problema: <g>no se pierde</g>",
+   "sub": "Seguía ahí al año siguiente."
+  },
+  {
+   "title": "Vuelve a tu rutina <g>mañana</g>",
+   "sub": "Sin dietas de castigo."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-06T18:00:00"
+}

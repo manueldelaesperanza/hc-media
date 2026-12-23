@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "¿Mito o ciencia?",
+   "title": "«Para tonificar: <g>poco peso, muchas repeticiones</g>»"
+  },
+  {
+   "title": "<g>Mito</g>",
+   "sub": "«Tonificar» es ganar músculo."
+  },
+  {
+   "title": "Poco o mucho peso: <g>mismo músculo</g>",
+   "sub": "Si llegas cerca del fallo."
+  },
+  {
+   "title": "Para más fuerza, <g>más carga</g>",
+   "sub": "Sin miedo a la barra."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-12T10:00:00"
+}

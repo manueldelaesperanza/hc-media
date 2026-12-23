@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "image": null,
+ "beats": [
+  {
+   "kicker": "Dato",
+   "title": "¿Qué deporte se asocia con <g>vivir más</g>?"
+  },
+  {
+   "title": "Raqueta: <g>−47% de mortalidad</g>",
+   "sub": "80.306 adultos británicos."
+  },
+  {
+   "title": "Natación −28%, <g>aeróbic −27%</g>",
+   "sub": "Ciclismo −15%."
+  },
+  {
+   "title": "El mejor: <g>el que repites</g>",
+   "sub": "Y si es con gente, mejor."
+  }
+ ],
+ "seg": 2.0,
+ "outro": false,
+ "publish": "2027-01-17T10:00:00"
+}
